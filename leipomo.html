@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SweetMoments Leipomo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="leipomo.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+<!-- NAVIGAATIO -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">SweetMoments</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#meista">Meistä</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tuotteet">Tuotteet</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galleria">Galleria (JSON)</a></li>
+        <li class="nav-item"><a class="nav-link" href="#yhteys">Yhteystiedot</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero d-flex align-items-center justify-content-center">
+  <h1 class="display-4 fw-bold text-white">Kotileipomo</h1>
+</header>
+
+<!-- MEISTÄ -->
+<section id="meista" class="container py-5">
+  <h2>Meistä</h2>
+  <p>SweetMoments on pieni kotileipomo Joensuussa. Valmistamme tuoreita ja rakkaudella tehtyjä leivonnaisia käsityönä.</p>
+</section>
+
+<!-- TUOTTEET -->
+<section id="tuotteet" class="container py-5">
+  <h2>Tuotteet</h2>
+  <div class="row">
+
+    <div class="col-md-4 mb-4">
+      <div class="card product-card shadow-sm">
+        <img src="cupcake.jpg" class="card-img-top" alt="Cupcake">
+        <div class="card-body">
+          <h5 class="card-title">Cupcaket</h5>
+          <p class="card-text">Kuohkeita ja herkullisia cupcakeseja eri mauissa.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card product-card shadow-sm">
+        <img src="kakku2.webp" class="card-img-top" alt="Kakku">
+        <div class="card-body">
+          <h5 class="card-title">Täytekakut</h5>
+          <p class="card-text">Kauniit ja maukkaat kakut juhliin ja arkeen.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card product-card shadow-sm">
+        <img src="keksit.jpg" class="card-img-top" alt="Keksit">
+        <div class="card-body">
+          <h5 class="card-title">Keksit</h5>
+          <p class="card-text">Rapeita ja käsintehtyjä keksejä.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- JSON GALLERIA -->
+<section id="galleria" class="container py-5">
+  <h2>Inspiraatiogalleria (JSON API)</h2>
+  <p>Nämä kuvat haetaan ulkoisesta JSON-rajapinnasta (Picsum API).</p>
+
+  <div id="image-container" class="row"></div>
+</section>
+
+<!-- YHTEYSTIEDOT -->
+<section id="yhteys" class="container py-5">
+  <h2>Yhteystiedot</h2>
+  <p>Sähköposti: info@sweetmoments.fi</p>
+  <p>Instagram: @sweetmoments</p>
+  <p>Osoite: Joensuu</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+  <p>© 2026 SweetMoments Leipomo</p>
+</footer>
+
+<script src="js/leipomo.js"></script>
+</body>
+</html>
